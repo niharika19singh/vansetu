@@ -1,0 +1,17 @@
+.venv/
+cache/
+__pycache__/
+.env
+backend/.env
+*.pyc
+.pytest_cache/
+.agents/
+.tests/
+*.tif
+*.tiff
+node_modules/
+venv/
+dist/
+stats.json
+.DS_Store
+backend/data/feedback/
